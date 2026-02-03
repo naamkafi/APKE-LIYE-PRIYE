@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FOR YOU MY 5 YR CUTU BEYBEEEE WIFEY ❤️</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background:linear-gradient(135deg,#ff4d6d,#ff758f,#fad0c4);
+  overflow:hidden;
+}
+
+/* sections */
+.section{display:none;height:100vh;padding:20px;color:#fff;text-align:center}
+.section.active{display:flex;justify-content:center;align-items:center}
+
+/* box */
+.box{
+  background:rgba(0,0,0,.5);
+  padding:30px;border-radius:32px;max-width:860px;
+  box-shadow:0 25px 70px rgba(0,0,0,.55);
+  animation:pop .7s ease;
+}
+@keyframes pop{from{transform:scale(.75);opacity:0}to{transform:scale(1);opacity:1}}
+
+/* buttons */
+button{
+  margin:12px;padding:15px 40px;border:none;border-radius:45px;
+  background:linear-gradient(45deg,#ff1e56,#ff758f);
+  color:#fff;font-size:1.05em;cursor:pointer;
+  box-shadow:0 12px 35px rgba(0,0,0,.4)
+}
+button:hover{transform:scale(1.1)}
+
+/* images */
+img{
+  width:300px;border-radius:28px;margin:15px 0;
+  box-shadow:0 18px 45px rgba(0,0,0,.6)
+}
+
+/* floating hearts */
+.heart{
+  position:fixed;bottom:-40px;font-size:26px;
+  animation:float 7s linear infinite;opacity:.9
+}
+@keyframes float{
+  from{transform:translateY(0) rotate(0)}
+  to{transform:translateY(-120vh) rotate(360deg);opacity:0}
+}
+
+/* kiss hug */
+.kiss,.hug{
+  position:fixed;font-size:44px;
+  animation:boom 1.8s ease-out forwards
+}
+@keyframes boom{
+  from{transform:scale(.3);opacity:0}
+  to{transform:scale(1.7);opacity:0}
+}
+
+/* fireworks */
+.fire{
+  position:fixed;font-size:32px;
+  animation:fire 2.2s ease-out forwards
+}
+@keyframes fire{
+  from{transform:scale(.4);opacity:1}
+  to{transform:scale(3);opacity:0}
+}
+
+/* sparkle */
+.spark{position:fixed;font-size:18px;animation:spark 2s ease-out forwards}
+@keyframes spark{from{opacity:1}to{opacity:0;transform:scale(2)}}
+
+/* shake */
+.shake{
+  animation:shake .4s infinite;
+}
+@keyframes shake{
+  0%{transform:translate(2px,2px)}
+  25%{transform:translate(-2px,2px)}
+  50%{transform:translate(-2px,-2px)}
+  75%{transform:translate(2px,-2px)}
+  100%{transform:translate(2px,2px)}
+}
+
+/* popup */
+#popup{
+  position:fixed;inset:0;background:rgba(0,0,0,.75);
+  display:none;justify-content:center;align-items:center;z-index:999
+}
+#popup .card{
+  background:linear-gradient(135deg,#ff1e56,#ff758f);
+  padding:40px;border-radius:35px;color:#fff;
+  box-shadow:0 25px 70px rgba(0,0,0,.6);
+  animation:pop .6s ease
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="section active" id="page1">
+  <div class="box">
+    <h1>💌 Hey Avanuuuu Baby 💌</h1>
+    <p id="typeText"></p>
+    <button id="btn1" style="display:none" onclick="go(2)">
+      Open Letter Slowly Aram thi hn jaan 😌💖
+    </button>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="section" id="page2">
+  <div class="box">
+    <h1>⚠️ Warning My Love ⚠️</h1>
+    <p>
+      Is website me aage milega:<br><br>
+      💕 Unlimited pyaar<br>
+      😘 Cheesy lines<br>
+      🥹 Emotional damage<br>
+      😌 Ek ziddi ladki ke liye full vibe wifeyy<br><br>
+      Agar dil weak hai… toh bhi continue karo main hoon n ❤️
+    </p>
+    <button onclick="go(3)">Mujhe sab chahiye 😏➡️</button>
+  </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="section" id="page3">
+  <div class="box">
+    <h1>📸 Us. Always Us.</h1>
+    <img id="photo" src="photo1.jpg">
+    <p id="caption">Bas yahin se main haar gaya ❤️</p>
+    <div>
+      <button onclick="prevPhoto()">⬅️</button>
+      <button onclick="nextPhoto()">➡️</button>
+    </div>
+    <button onclick="go(4)">Dil ki baatein 🥹</button>
+  </div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="section" id="page4">
+  <div class="box">
+    <h1>💖 kem tu special chhe</h1>
+    <p>
+      tu maro jiv chhe prem suu eto tej sikhvadyu ne 😍<br><br>
+      Tu gusso kare chh pan sudhri to huu j jau chhu n🥹<br><br>
+      Tu mari freind bestfreind life partner wifey badhuuu j tu chhe❤️<br><br>
+      Are haan… mar baydi beta tu tu 5 yr ni thai gai yeayyy 😌🔥
+    </p>
+    <button onclick="kiss()">Kiss 😘</button>
+    <button onclick="hug()">Hug 🤗</button>
+    <button onclick="go(5)">Game khele? 🎮</button>
+  </div>
+</div>
+
+<!-- PAGE 5 -->
+<div class="section" id="page5">
+  <div class="box">
+    <h1>❤️ Tap My Heart ❤️</h1>
+    <p>Score: <span id="score">0</span></p>
+    <button onclick="addScore()">❤️ TAP ❤️</button>
+    <button onclick="go(6)">Enough, I won 😌➡️</button>
+  </div>
+</div>
+
+<!-- PAGE 6 -->
+<div class="section" id="page6">
+  <div class="box">
+    <h1>🥹 ek vaat kau?</h1>
+    <p>
+      i know thodo bau nai samjhto hou perfect nthi…<br>
+      pan bas jode raisu bs pyaar thi no jagda badhu loved dovey ❤️<br><br>
+      Tu chhe n jode badhu j sikhi lais bani jais perfect…<br>
+      dunniya ma kai perfect hoy na hoy but tu anf huu perfect chhie 😌
+      we will marry and make such cute biggg family roj exam apsu cutu
+    </p>
+    <button onclick="go(7)">Promise 🤞</button>
+  </div>
+</div>
+
+<!-- PAGE 7 -->
+<div class="section" id="page7">
+  <div class="box">
+    <h1>🤞 maro prem tu</h1>
+    <p>
+      Tu roye — main gale lagaaun 😢❤️<br><br>
+      Tu hase — main aur zyada hansaun 😄<br><br>
+      Tu meri hai — aur main sirf tera 💍
+    </p>
+    <button onclick="openPropose()">Last Surprise 🎁</button>
+  </div>
+</div>
+
+<!-- PAGE 8 -->
+<div class="section" id="page8">
+  <div class="box">
+    <h1>🎂 I Love You Avanuuuu 🎂</h1>
+    <p>
+      Tu ziddi to chhe…<br>
+      pan mara mate avi j rehje game em karje bas taro nano baby n hu man jode sachvje ❤️<br><br>
+      Aaj, kal, hamesha — sirf TU 💖
+    </p>
+  </div>
+</div>
+
+<!-- PROPOSE POPUP -->
+<div id="popup">
+  <div class="card">
+    <h2>💍 Will You Be My Forever? 💍</h2>
+    <button onclick="yes()">YES 😭❤️</button>
+    <button id="noBtn" onmouseover="run()">NO 🙈</button>
+  </div>
+</div>
+
+<script>
+/* typing SAME */
+const text=`ato bas nano evo prem tara mate baki hu to hayyy
+bs jode ayi n akhi raat hug kari n sui rau want to make you feel safe maru home.
+
+"I love you meri ziddi si, pyaari si wifey ❤️"`;
+let i=0;
+function typeWriter(){
+  if(i<text.length){
+    typeText.innerHTML+=text.charAt(i);i++;
+    setTimeout(typeWriter,45)
+  }else btn1.style.display="inline-block"
+}
+typeWriter();
+
+/* navigation */
+function go(n){
+  document.querySelectorAll(".section").forEach(s=>s.classList.remove("active"));
+  document.getElementById("page"+n).classList.add("active");
+  sparkle();
+}
+
+/* photos */
+const photos=[
+{src:"photo1.jpg",text:"haaayyy baby❤️"},
+{src:"photo2.jpg",text:"Smile = jaan ap 🥹"},
+{src:"photo3.jpg",text:"My wifey 😌"},
+{src:"photo4.jpg",text:"Home feels like you 🏠"},
+{src:"photo5.jpg",text:"Every day, choose you 💕"},
+{src:"photo6.jpg",text:"Forever starts here 💍"},
+{src:"photo7.jpg",text:"Us > everything 🌍"}
+];
+let p=0;
+function showPhoto(){photo.src=photos[p].src;caption.innerText=photos[p].text}
+function nextPhoto(){p=(p+1)%photos.length;showPhoto()}
+function prevPhoto(){p=(p-1+photos.length)%photos.length;showPhoto()}
+
+/* game */
+let score=0;
+function addScore(){score++;scoreEl.innerText=score}
+
+/* hearts rain */
+setInterval(()=>{
+  const h=document.createElement("div");
+  h.className="heart";
+  h.innerText=Math.random()>.5?"❤️":"💖";
+  h.style.left=Math.random()*100+"vw";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),7000);
+},260);
+
+/* kiss hug */
+function kiss(){emojiRain("😘")}
+function hug(){emojiRain("🤗")}
+function emojiRain(e){
+  for(let i=0;i<10;i++){
+    const x=document.createElement("div");
+    x.className="kiss";x.innerText=e;
+    x.style.left=Math.random()*100+"vw";
+    x.style.top=Math.random()*100+"vh";
+    document.body.appendChild(x);
+    setTimeout(()=>x.remove(),1800);
+  }
+}
+
+/* sparkle */
+function sparkle(){
+  for(let i=0;i<12;i++){
+    const s=document.createElement("div");
+    s.className="spark";s.innerText="✨";
+    s.style.left=Math.random()*100+"vw";
+    s.style.top=Math.random()*100+"vh";
+    document.body.appendChild(s);
+    setTimeout(()=>s.remove(),2000);
+  }
+}
+
+/* propose */
+function openPropose(){popup.style.display="flex"}
+function yes(){
+  popup.style.display="none";
+  document.body.classList.add("shake");
+  fireworks();kiss();hug();
+  setTimeout(()=>{document.body.classList.remove("shake");go(8)},1200);
+}
+function run(){
+  const b=document.getElementById("noBtn");
+  b.style.position="absolute";
+  b.style.left=Math.random()*80+"%";
+  b.style.top=Math.random()*80+"%";
+}
+
+/* fireworks */
+function fireworks(){
+  for(let i=0;i<20;i++){
+    const f=document.createElement("div");
+    f.className="fire";f.innerText="🎆";
+    f.style.left=Math.random()*100+"vw";
+    f.style.top=Math.random()*100+"vh";
+    document.body.appendChild(f);
+    setTimeout(()=>f.remove(),2200);
+  }
+}
+</script>
+
+</body>
+</html>
